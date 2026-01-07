@@ -1,0 +1,11 @@
+Jaka jest podstawowa funkcja wątku EDT w aplikacjach Swing?
+Funkcja EDT: Odpowiada za obsługę zdarzeń interfejsu (kliknięcia) oraz renderowanie (rysowanie) wszystkich komponentów GUI.
+
+Dlaczego próba bezpośredniego wykonania zapytania SQL w metodzie actionPerformed przycisku jest zła?
+Blokuje on wątek EDT, co powoduje całkowite "zamrożenie" interfejsu użytkownika na czas trwania operacji.
+
+Która metoda klasy SwingWorker jest bezpieczna do aktualizacji komponentów GUI (np. JLabel) po zakończeniu długiej operacji?
+Jest to metoda done(), która wykonuje się automatycznie w wątku EDT po zakończeniu pracy w tle.
+
+W którym wątku (EDT czy roboczym) jest wykonywana metoda doInBackground()?
+Jest wykonywana w wątku roboczym (tle), całkowicie odseparowanym od głównego wątku interfejsu.
